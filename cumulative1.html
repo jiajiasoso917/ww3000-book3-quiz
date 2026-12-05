@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 3 - Cumulative Test 1 (Lessons 1–5)</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 3 &mdash; Cumulative Test 1 (Lessons 1–5)</h1>
+<p>Read the passage. Choose the best answer for each sentence or question about a bold word.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Test: C1 &nbsp;·&nbsp; Questions: 12 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div class="passage">
+<h2>Honeybees</h2>
+    <p>Insects that live in groups, such as ants and honeybees, are called &ldquo;social insects.&rdquo; They are unusually <b>intelligent</b>. Honeybees&rsquo; homes are called hives. The <b>average</b> honeybee hive, or colony, has about 50,000 <b>residents</b>.</p>
+    <p>There are three kinds of bees in the hive: drones, workers, and queens. The drones&rsquo; job is to mate with the queen. The queen lays all the eggs for the colony. &ldquo;Worker bees&rdquo; is a <b>suitable</b> name for the second kind of bee. These bees work very hard indeed. The younger workers stay in the hive to feed the queen, the drones, and the young bees. Workers are also the ones who build and repair the hive. They use wax that comes from their own bodies to do the repairs. These <b>amazing</b> insects clean the hive and take charge of the honey-making <b>process</b> as well. Workers often protect the hive against any attackers, such as bears and humans. Unfortunately for them, their efforts are often <b>fatal</b>.</p>
+    <p>To make honey, bees collect <b>nectar</b> from plants. They place the nectar in special areas of the hive. The nectar is far more watery than honey is. Over time, the <b>moisture</b> in the nectar disappears into the air. Then the nectar becomes honey. The worker bees enclose this honey in wax. Then they store it for later use.</p>
+    <p>Worker bees are also able to control how hot or cold the hive is. When it is too cold, many bees gather close together. This creates warmth. When the hive is too hot, the bee eggs will not grow properly. So the worker bees place drops of water around the hive. Then they <b>flutter</b> their wings to cool it off.</p>
+    <p>Inside the hive, the queen bee is cared for by a special group of bees. These workers crowd around the queen. They feed her and touch her. They rub their antennae on the queen. Then they spread her smell throughout the hive. This comforts the other bees. They sense that as long as the queen is at home and laying eggs, all is well. Sometimes the <b>current</b> queen leaves, or grows too old and <b>frail</b> to lay eggs. When that happens, the other bees soon find out. Having no queen makes them very nervous. So they immediately build larger areas in the hive for some of the baby bees. They feed these babies an extra sugary food called royal jelly. This helps them to grow larger than normal. It turns them into baby queen bees. If more than one new queen appears at the same time, they fight to the death. The winner becomes the new queen of the hive.</p>
+  </div>
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "C1";
+const LESSON_NUM = 201;
+const NO_SHUFFLE = true;
+const NO_SAVE = true;
+const RESULT_LABEL = "Cumulative Test 1";
+const QUESTIONS = [{"q": "<b>Intelligent</b> means", "o": ["large.", "able to produce honey.", "friendly.", "able to learn easily."], "a": 3}, {"q": "An <b>average</b> hive is one that is", "o": ["filled with honeybees.", "of the usual size.", "able to produce honey.", "smaller than usual."], "a": 1}, {"q": "In this passage, <b>residents</b> means", "o": ["bees that live in the hive.", "people who live nearby.", "people who take care of the bees.", "visitors to the hive."], "a": 0}, {"q": "Which of the following would be a <b>suitable</b> name for a really big dog?", "o": ["Tiny", "Peanut", "Bear", "Mouse"], "a": 2}, {"q": "In this passage, <b>amazing</b> means", "o": ["social.", "able to fly.", "causing problems.", "causing surprise."], "a": 3}, {"q": "\"The honey-making <b>process</b>\" means", "o": ["the steps in making honey.", "the gathering of honey.", "the sale of honey.", "the amount of time it takes to make honey."], "a": 0}, {"q": "<b>Fatal</b> means", "o": ["causing injury.", "causing death.", "causing fate.", "causing anger."], "a": 1}, {"q": "<b>Nectar</b> is", "o": ["a kind of fruit.", "a kind of vegetable.", "the sweet liquid produced by some plants.", "the wax used to build beehives."], "a": 2}, {"q": "Which of the following is not a form of <b>moisture</b>?", "o": ["water", "sand", "sweat", "juice"], "a": 1}, {"q": "When bees <b>flutter</b> their wings, they", "o": ["keep them perfectly still.", "sting someone.", "fall to the ground.", "flap them quickly."], "a": 3}, {"q": "Something that is <b>current</b> is", "o": ["from the past.", "up to date.", "in the future.", "old."], "a": 1}, {"q": "<b>Frail</b> means", "o": ["weak.", "hungry.", "strong.", "angry."], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

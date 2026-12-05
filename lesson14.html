@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 3 - Lesson 14 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 3 &mdash; Lesson 14 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L14 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L14";
+const LESSON_NUM = 14;
+const QUESTIONS = [{"q": "To doze is to", "o": ["snack.", "nap", "wonder.", "giggle."], "a": 1}, {"q": "A deed is a paper that shows", "o": ["who owns a building.", "the country someone comes from.", "that someone is qualified to drive a car.", "the date when someone was born."], "a": 0}, {"q": "If you are positive that you know the right answer, you are almost sure", "o": ["are certain.", "think that your answer might be correct.", "are pretty sure that your answer", "is wrong."], "a": 1}, {"q": "A bold person shows little or no", "o": ["sense.", "kindness.", "fear.", "curiosity."], "a": 2}, {"q": "Another word for cunning is", "o": ["sly.", "fearful.", "curious.", "nervous."], "a": 0}, {"q": "A jagged rock is one that has", "o": ["transparent crystals.", "stripes of color.", "a slick, shiny surface.", "sharp points and edges."], "a": 3}, {"q": "Someone with a positive attitude", "o": ["usually", "looks at what makes things better.", "is not very sure what to do. feels very sad.", "points out what is wrong."], "a": 0}, {"q": "To respect someone is to", "o": ["love that person.", "wonder what that person is like.", "feel sorry for that person.", "look up to that person."], "a": 3}, {"q": "Someone who is responsible for an accident", "o": ["is too trustworthy to cause an accident.", "saw the accident.", "caused the accident.", "caused the accident on purpose."], "a": 2}, {"q": "One version of a story is", "o": ["the first half only.", "one person's way of telling it.", "the story's title.", "one of the drawings that goes with it."], "a": 1}, {"q": "To have respect for someone's", "o": ["ideas is to have a high opinion of their value.", "listen to them.", "imitate them.", "try to figure out what they mean."], "a": 0}, {"q": "Which means the same as responsible?", "o": ["intelligent", "reliable", "loving?", "gentle"], "a": 1}, {"q": "Why might someone smuggle a package out of the country? because it is very heavy", "o": ["because it contains food that will spoil", "because it contains something", "breakable", "because it contains stolen items"], "a": 3}, {"q": "Which of these is a good deed?", "o": ["a delicious meal", "an interesting book", "a helpful act", "a friendly dog"], "a": 2}, {"q": "which of these people shows cunning?", "o": ["Amina, who never does her homework", "Ben, who is clever at fooling others", "Carlos, who hurts others on purpose", "Dena, who is afraid of the dark"], "a": 1}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

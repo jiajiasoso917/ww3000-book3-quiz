@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 3 - Final Test 2 (Lessons 1–15)</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 3 &mdash; Final Test 2 (Lessons 1–15)</h1>
+<p>Read the passage. Choose the best answer for each sentence or question about a bold word.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Test: F2 &nbsp;·&nbsp; Questions: 12 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div class="passage">
+<p>Dear Ms. Grump:</p>
+    <p>The <b>primary</b> purpose of this letter is to say how sorry I am about last night. I also wish to <b>convey</b> Popsie&rsquo;s apologies. Believe me, she deeply <b>regrets</b> last night&rsquo;s events I think she has finally <b>grasped</b> the idea that those black and white creatures are to be avoided! She did not ruin your night&rsquo;s sleep out of <b>malice</b>. She simply happened to be in your backyard at the wrong time. Besides, Popsie, too, experienced quite an <b>ordeal</b>. This morning she was in absolute <b>misery</b>. I hope she will feel better after a <b>series</b> of baths. It will be a long time before poor Popsie <b>risks</b> another meeting with a skunk.</p>
+    <p>This morning I phoned the city&rsquo;s animal control office. I complained about the skunk problem in our neighborhood. I must say, I was disappointed by the clerk&rsquo;s unhelpful <b>attitude</b>. She said that this unpleasant event would not have happened if I had kept Popsie indoors! Can you believe it?</p>
+    <p>Thank you, Ms Grump, for reading my <b>version</b> of last night&rsquo;s events. You are so understanding. I&rsquo;m sure you will forgive dear Popsie and me. I hope that in the future we will continue to be good neighbors with no <b>gulf</b> between us.</p>
+    <p>Sincerely,<br>Harold Huntsman-Trout</p>
+  </div>
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "F2";
+const LESSON_NUM = 302;
+const NO_SHUFFLE = true;
+const NO_SAVE = true;
+const RESULT_LABEL = "Final Test 2";
+const QUESTIONS = [{"q": "In this letter, <b>primary</b> means", "o": ["urgent.", "first in importance.", "first in numbered order.", "serious."], "a": 1}, {"q": "In this letter, <b>convey</b> means", "o": ["make known or pass on.", "laugh about.", "carry from place to place.", "discuss."], "a": 0}, {"q": "Mr. Huntsman-Trout says that his dog \"<b>regrets</b> last night's events.\" This means that Popsie", "o": ["actually feels glad about the events.", "wishes that she had made more noise.", "was not really bothered when the skunk sprayed her.", "is very sorry that the skunk sprayed her."], "a": 3}, {"q": "In this letter, <b>grasped</b> means", "o": ["understood.", "caught.", "held.", "carried."], "a": 0}, {"q": "What does <b>malice</b> mean in this sentence?", "o": ["carelessness", "anger", "a wish to hurt others on purpose", "a lack of concern for other people's problems"], "a": 2}, {"q": "In this letter, <b>ordeal</b> means", "o": ["an exciting experience.", "an upsetting experience.", "a puzzling experience.", "a joyful experience."], "a": 1}, {"q": "<b>Misery</b> means the OPPOSITE of", "o": ["curiosity.", "boredom.", "forgiveness.", "joy."], "a": 3}, {"q": "A <b>series</b> of baths means", "o": ["a number of baths.", "one bath.", "a long bath.", "a hot bath with lots of soap."], "a": 0}, {"q": "In this letter, <b>risks</b> means", "o": ["experiences.", "chooses to have.", "takes the chance of being hurt.", "takes the chance of upsetting someone else."], "a": 2}, {"q": "Why was Mr Huntsman-Trout disappointed by the clerk's <b>attitude</b>?", "o": ["because the clerk was not sorry about Ms. Grump's bad night", "because the clerk took Mr. Huntsman-Trout's side against his neighbor", "because the clerk did not seem interested in helping wild animals", "because the clerk blamed Mr. Huntsman-Trout for the problem"], "a": 3}, {"q": "How many <b>versions</b> of the events are there in this letter?", "o": ["one version—Mr. Huntsman-Trout's", "two versions—Mr. Huntsman-Trout's and Ms. Grump's", "three versions—Mr. Huntsman-Trout's, Ms. Grump's, and Popsie's", "none"], "a": 0}, {"q": "Mr Huntsman Trout says that he hopes there will be no <b>gulf</b> between him and Ms Grump. He means that he hopes", "o": ["they will continue to be friendly with each other.", "they will continue to live in the same neighborhood.", "there will never be a body of water between their two houses", "there will never be a valley or chasm in their neighborhood."], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

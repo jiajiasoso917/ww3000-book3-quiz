@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 3 - Lesson 9 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 3 &mdash; Lesson 9 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L9 &nbsp;·&nbsp; Questions: 18 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L9";
+const LESSON_NUM = 9;
+const QUESTIONS = [{"q": "A mother bear defends her cubs to", "o": ["warm them.", "teach them how to hunt.", "keep them from harm.", "feed them."], "a": 2}, {"q": "Which of these might someone", "o": ["confess to? winning a race", "stealing some money?", "getting a perfect score on a test", "going home after school"], "a": 1}, {"q": "Which of these has a solution?", "o": ["a puzzle", "a rock", "a chair", "a blanket"], "a": 0}, {"q": "Malice is a wish to", "o": ["explain what is wrong.", "solve a problem.", "run away from an enemy.", "hurt others on purpose."], "a": 3}, {"q": "Felix hinted that a surprise was", "o": ["coming. To hint at something is to laugh about it.", "talk about it all the time.", "suggest it without actually", "saying so. wonder whether it will happen."], "a": 2}, {"q": "Misery is a feeling of great", "o": ["unhappiness.", "curiosity.", "jealousy.", "relief."], "a": 0}, {"q": "The store owner keeps the jewels in", "o": ["individual boxes. This means that the boxes have strong locks.", "there is only one box.", "each jewel has its own box.", "the boxes are lined with velvet."], "a": 2}, {"q": "We surveyed the farmland. This means that we walked around the farm.", "o": ["looked over the farmland.", "did chores on the farm.", "listened to the sounds of the farm", "animals."], "a": 1}, {"q": "An individual is", "o": ["one person.", "a mother and father.", "a group of friends.", "a large family."], "a": 0}, {"q": "The painter did a miserable job on the room. This means that she", "o": ["complained about having to paint the room.", "did not enjoy painting the room.", "painted the room very poorly.", "felt sad while she was painting the room."], "a": 2}, {"q": "A person who does something", "o": ["malicious wants to break the law.", "become famous.", "steal some money.", "cause harm or pain."], "a": 3}, {"q": "A gradual change is one that happens", "o": ["in a week.", "at school.", "at home.", "little by little."], "a": 3}, {"q": "A person with a fearful attitude is", "o": ["afraid to try new things.", "under eighteen years old.", "often careless.", "not afraid to try something new."], "a": 0}, {"q": "Which of these is a solution?", "o": ["three different kinds of beans mixed together", "a mixture of nuts and dried fruit", "a mixture of sugar and water", "a mixture of butter and sugar"], "a": 2}, {"q": "Which of these is a survey? a study designed to find out which yogurt flavor is most popular", "o": ["a supermarket that sells many different flavors and brands", "of yogurt", "a store customer who likes only one brand of yogurt", "a factory that makes many different flavors of yogurt"], "a": 0}, {"q": "Which of these might be a hint? Insects have six legs and spiders have eight.", "o": ["Tarantulas are large spiders.", "It has eight legs and its name", "begins with t.", "It is a spider called a tarantula."], "a": 2}, {"q": "If you defend someone in an argument, you", "o": ["refuse to listen to that person.", "speak in favor of that person.", "listen to that person's ideas.", "secretly believe that person is wrong."], "a": 1}, {"q": "Which means the OPPOSITE of", "o": ["miserable?", "joyful", "intelligent thoughtful", "tidy"], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 3 - Lesson 5 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 3 &mdash; Lesson 5 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L5 &nbsp;·&nbsp; Questions: 21 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L5";
+const LESSON_NUM = 5;
+const QUESTIONS = [{"q": "There was a fifteen-minute interval between the two movies. In this sentence, interval means", "o": ["drinking fountain.", "snack bar between two theaters.", "period of time between two events.", "cartoon."], "a": 2}, {"q": "A milestone in a person's life is", "o": ["an important event.", "a difficult problem.", "a surprising event.", "something that happens every day."], "a": 0}, {"q": "To limit the number of guests invited", "o": ["to a party means to count them to make sure they are all coming.", "feel surprised that the guest list is so long.", "keep from inviting more than a certain number.", "forget to keep track of the number."], "a": 2}, {"q": "A sports league is a single sports team.", "o": ["a group of teams that play", "against each other.", "an area where people play sports.", "the equipment used for a certain sport."], "a": 1}, {"q": "A tennis court is", "o": ["a tennis racket.", "a tennis net.", "a tennis ball.", "an open, flat area for playing tennis."], "a": 3}, {"q": "Which of these wild animals live in", "o": ["the Arctic?", "desert reptiles", "polar bears monkeys", "kangaroos"], "a": 1}, {"q": "When you tackle a job, you", "o": ["do it or try to do it.", "ask someone else to do it.", "do it badly.", "forget to do it."], "a": 0}, {"q": "To elect someone is to", "o": ["argue with that person.", "tell that person to do a job.", "speak to that person.", "choose that person by voting."], "a": 3}, {"q": "An amazing event is one that causes", "o": ["people to feel wonder or surprise.", "great sadness.", "puzzled and angry.", "calm and happy."], "a": 0}, {"q": "A queen's court is her", "o": ["crown.", "home.", "king.", "horse."], "a": 1}, {"q": "Fishing tackle means", "o": ["kinds of fish.", "books about fishing.", "streams where people catch fish.", "tools needed for fishing."], "a": 3}, {"q": "If you elect to do something, you", "o": ["decide to let someone else do it.", "wonder if you should do it.", "choose to do it.", "think about doing it."], "a": 2}, {"q": "Along the street there are telephone", "o": ["poles at intervals of fifty feet. This means that there are fifty telephone poles.", "there are fifty feet between poles.", "each telephone pole is fifty feet tall.", "each telephone pole is fifty feet wide."], "a": 1}, {"q": "Recreation is anything that a person", "o": ["does to relax or have fun.", "build strong muscles.", "make money.", "help others."], "a": 0}, {"q": "Which of these would be most likely to amaze someone?", "o": ["a daily bus ride to school", "the view from the top of a mountain", "a peanut butter sandwich for lunch", "a trip to the grocery store"], "a": 1}, {"q": "Who holds trials in a court of law?", "o": ["a storekeeper", "a banker", "a judge?", "a teacher"], "a": 2}, {"q": "When a football player tackles another player, he or she", "o": ["passes this player the ball.", "stops this player by grabbing him", "or her. cheers for this player.", "lets this player know that he or she is coming."], "a": 1}, {"q": "Which of these words means about the same as arctic?", "o": ["windy", "muddy?", "rainy?", "ice-cold"], "a": 3}, {"q": "Karine's mom gave her a half-hour", "o": ["limit on the Internet. This means that she may not use the Internet for longer than half an hour.", "she may use the Internet for half an hour or longer.", "it will take her longer than half an hour to finish using the Internet.", "she does not like to use the Internet."], "a": 0}, {"q": "Which of these messages might appear on a milestone?", "o": ["Orange Juice $1.00", "No Parking Here", "Chicago 150 miles?", "Coffee Shop"], "a": 2}, {"q": "Which of these describes a league?", "o": ["one artist", "a group of people working together to help artists", "a group of paintings in an art show", "a store that sells art supplies such as paints and brushes"], "a": 1}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

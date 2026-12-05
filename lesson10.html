@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 3 - Lesson 10 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 3 &mdash; Lesson 10 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L10 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L10";
+const LESSON_NUM = 10;
+const QUESTIONS = [{"q": "A cathedral is a large", "o": ["school.", "sports arena.", "church.", "theater."], "a": 2}, {"q": "A cable is made of twisted strands of", "o": ["wire.", "yarn.", "hair.", "cotton."], "a": 0}, {"q": "A coal shaft is a", "o": ["person who works in a coal mine.", "container that carries coal up from underground.", "tunnel that goes straight down into a coal mine.", "tool for digging coal."], "a": 2}, {"q": "Which of these is a heating device?", "o": ["a telephone", "a furnace", "a cocoon", "a fan"], "a": 1}, {"q": "In history, a landmark is", "o": ["a building.", "a joyful event.", "a tragic event.", "an important event."], "a": 3}, {"q": "What might a farmer use to convey", "o": ["milk products?", "a truck", "a cow some cheese?", "a milking machine"], "a": 0}, {"q": "Which of these is a structure?", "o": ["a redwood tree", "a collie dog?", "a school building", "a mountaintop"], "a": 2}, {"q": "Plastic-covered cables are used", "o": ["to carry furniture to customers' homes.", "food to grocery stores.", "luggage in airports.", "electric currents."], "a": 3}, {"q": "Which of these carries freight?", "o": ["a forest", "a ship", "a dog", "a restaurant worker"], "a": 1}, {"q": "In a motor or machine, what is a shaft?", "o": ["It is a container for fuel.", "It is a button that turns the motor on and off.", "It is a cord that brings electrical power to the motor.", "It is a bar that connects moving parts."], "a": 3}, {"q": "How might someone convey good", "o": ["wishes?", "by sending a greeting card", "by taking a walk in the sunshine by feeling joyful", "by listening to music"], "a": 0}, {"q": "Which of these is a San Francisco landmark? a person who lives in San", "o": ["Francisco", "the Golden Gate Bridge", "a park bench in San Francisco", "a sidewalk in San Francisco"], "a": 1}, {"q": "Which of these are cooking methods?", "o": ["frying, baking, and boiling", "eggs, bacon, and toast", "pots, pans, and dishes", "knives, forks, and spoons"], "a": 0}, {"q": "Which of these usually has a rod to hold it up?", "o": ["a tree", "a table", "a curtain", "a door"], "a": 2}, {"q": "Which of these has a shaft?", "o": ["an apple", "an arrow", "a table", "a bed"], "a": 1}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 3 - Lesson 7 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 3 &mdash; Lesson 7 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L7 &nbsp;·&nbsp; Questions: 18 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L7";
+const LESSON_NUM = 7;
+const QUESTIONS = [{"q": "\"We must act quickly!\" means, \"We must run away quickly!\"", "o": ["\"We must do something quickly!\"", "\"We must pretend that we are in", "a hurry! \"", "\"The play is about to start!\""], "a": 1}, {"q": "To mystify someone is to", "o": ["upset that person.", "amaze that person.", "make that person feel happy.", "puzzle that person."], "a": 3}, {"q": "To be a Laura Ingalls Wilder fan is to", "o": ["enjoy this author's books", "very much. find mistakes in her books.", "sell her books.", "be a member of her family."], "a": 0}, {"q": "To give someone advice is to pay that person for their work.", "o": ["offer suggestions to that person.", "give that person a giff.", "scold that person for doing", "something wrong."], "a": 1}, {"q": "An additional payment is", "o": ["a small payment.", "the usual payment.", "an extra payment.", "a payment that is too large."], "a": 2}, {"q": "When an object vanishes, it", "o": ["grows more colorful.", "goes out of sight.", "grows shinier.", "grows larger."], "a": 1}, {"q": "A comedy act is a", "o": ["funny book.", "funny movie.", "person who writes jokes.", "comedy show."], "a": 3}, {"q": "To memorize a poem is to", "o": ["learn it by heart.", "read it to someone.", "write it.", "study it."], "a": 0}, {"q": "When twenty people fan out, they", "o": ["use fans to cool themselves off.", "spread out in the shape of a fan.", "cheer for their favorite ballplayers.", "fold paper to make fans."], "a": 1}, {"q": "Rex acts in plays and movies. This means that he is an actor.", "o": ["watches movies and plays.", "makes costumes for movies?", "and plays.", "writes the music for movies and plays."], "a": 0}, {"q": "People use electric fans to", "o": ["vacuum rugs.", "brush their teeth.", "cool off.", "beat eggs."], "a": 2}, {"q": "A five-minute pause is a", "o": ["five-minute lesson.", "five-minute snack.", "five-minute TV commercial.", "five-minute break."], "a": 3}, {"q": "Which of these is transparent?", "o": ["a gold coin", "a sheet of cardboard", "a window", "a pillow"], "a": 2}, {"q": "Liz performed a kind act. This", "o": ["means that Liz did something kind.", "Liz pretended to be kind.", "Liz played the part of a kind woman in a play.", "someone was kind to Liz."], "a": 0}, {"q": "If you crumple a paper bag, it will", "o": ["become", "wrinkled.", "torn.", "wet."], "a": 0}, {"q": "What might someone use to fan herself?", "o": ["an apple", "a refrigerator", "a magazine", "some pudding"], "a": 2}, {"q": "Which of these is divided into acts?", "o": ["a novel", "a play", "a poem", "a song?"], "a": 1}, {"q": "To pause is to", "o": ["take a long vacation.", "stop for a short time.", "think carefully.", "gaze at an amazing sight."], "a": 1}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

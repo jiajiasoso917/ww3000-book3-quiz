@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 3 - Lesson 8 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 3 &mdash; Lesson 8 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L8 &nbsp;·&nbsp; Questions: 16 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L8";
+const LESSON_NUM = 8;
+const QUESTIONS = [{"q": "A cat's spine is its", "o": ["paw.", "belly.", "backbone.", "nose."], "a": 2}, {"q": "Which of these might contain a pearl necklace?", "o": ["a woman", "a jewelry box", "an oil painting", "a thief"], "a": 1}, {"q": "A nursery is a room set aside for", "o": ["babies and small children.", "eating meals.", "talking with friends.", "reading books."], "a": 0}, {"q": "Marshy ground is", "o": ["hard and rocky.", "soft and moist.", "snowy.", "dry and sandy."], "a": 1}, {"q": "Another word for reliable is", "o": ["intelligent.", "gentle.", "clever.", "trustworthy."], "a": 3}, {"q": "A plant that thrives grows", "o": ["on a garden fence.", "slowly.", "strong and healthy.", "on another plant's branches."], "a": 2}, {"q": "A door's hinges are for", "o": ["locking the door.", "shutting out cold or rainy weather.", "swinging the door open and shut.", "looking through the keyhole."], "a": 2}, {"q": "Julie has a habit of saying \"Um\" before she speaks. She does this", "o": ["for a good reason.", "without thinking.", "rarely.", "to annoy people."], "a": 1}, {"q": "To rely on someone is to", "o": ["joke with that person.", "tag that person while playing a game.", "describe that person.", "count on that person."], "a": 3}, {"q": "A person's body begins to digest food right after he or she", "o": ["eats the food.", "throws the food away.", "buys the food.", "grows the food."], "a": 0}, {"q": "What is another word for finicky?", "o": ["scared", "fussy", "conceited", "curious"], "a": 1}, {"q": "Which of these are habits? costumes for a school play", "o": ["jeans and T-shirts", "special clothes to wear when", "riding a horse", "clothes to wear to school"], "a": 2}, {"q": "A cactus's spines are", "o": ["juicy.", "sharp.", "its roots.", "its leaves."], "a": 1}, {"q": "Which of these is a container?", "o": ["a child's stuffed toy animal", "a comfortable chair", "a city bus with a few passengers", "a plastic box for leftover food"], "a": 3}, {"q": "Which of these is most likely to live in", "o": ["a marsh?", "a giraffe", "a polar bear a small fish", "a whale"], "a": 2}, {"q": "Which of these are on sale at a", "o": ["nursery?", "plants", "pets groceries", "car parts"], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 3 - Lesson 2 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 3 &mdash; Lesson 2 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L2 &nbsp;·&nbsp; Questions: 19 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L2";
+const LESSON_NUM = 2;
+const QUESTIONS = [{"q": "A steer is a young", "o": ["horse.", "bull.", "pig.", "dog."], "a": 1}, {"q": "The reverse side of a quarter is", "o": ["its other side.", "its shape.", "the metal it is made of.", "25 cents."], "a": 0}, {"q": "A launch is", "o": ["a fancy passenger ship.", "a submarine.", "a small rowboat.", "an open motorboat."], "a": 3}, {"q": "Drifts of snow are", "o": ["snowballs.", "snowstorms.", "piles of snow.", "snow sculptures."], "a": 2}, {"q": "A crew is a group of people who", "o": ["are in the same family.", "work together on a ship.", "are playing a game together.", "run a government together."], "a": 1}, {"q": "This fair has many attractions, such as rides, displays, and games. An attraction is something that", "o": ["people must do.", "draws people's attention.", "scares people.", "makes people unhappy."], "a": 1}, {"q": "To reverse means to", "o": ["go backward.", "walk in a circle.", "sit still.", "jump up and down."], "a": 0}, {"q": "To launch a ship is to", "o": ["load suitcases onto it.", "sink it.", "buy a ticket to sail on it.", "put it in the water."], "a": 3}, {"q": "The crossing guard signaled for the", "o": ["driver to stop. To signal is to send a friendly letter.", "a surprise package.", "a message or warning.", "someone to the store."], "a": 2}, {"q": "Which of these words have opposite meanings?", "o": ["above and below", "black and gray", "cozy and comfortable", "freezing and cold"], "a": 0}, {"q": "To launch a store is to", "o": ["sell it.", "buy it.", "clean it up.", "get it started."], "a": 3}, {"q": "To steer a bicycle is to", "o": ["pedal it.", "guide its direction.", "ride downhill.", "ride backwards."], "a": 1}, {"q": "Which two people are moving in opposite directions?", "o": ["Jack and Jill are walking to school together.", "Tom us and Teresa are swimming in a lake.", "Mike is flying north and Hesh is flying south.", "Pablo is playing ball and Peter is sitting on a bench."], "a": 2}, {"q": "lra dangled a toy above the kitten's head. This means that he", "o": ["let the toy hang loosely.", "bounced the toy on the floor.", "rolled the toy across the floor.", "set the toy on the kitten's head."], "a": 0}, {"q": "Which of these describes an attractive room?", "o": ["It is small, dirty, and messy.", "It has a doorway.", "It is large, clean, and bright.", "It is on the second floor of a building."], "a": 2}, {"q": "Which of these is most likely to be", "o": ["a signal?", "a sunset", "a red light α lamp?", "moonlight"], "a": 1}, {"q": "Which of these is an event?", "o": ["the sky", "your best friend", "an apple", "a school fair"], "a": 3}, {"q": "Which of these might drift along?", "o": ["a small boat", "a horse", "a child wearing hiking boots", "a mouse"], "a": 0}, {"q": "Which of these would be most likely to attract a mouse?", "o": ["some seeds", "a cat", "a comfortable chair", "a dog"], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

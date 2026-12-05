@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 3 - Lesson 6 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 3 &mdash; Lesson 6 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L6 &nbsp;·&nbsp; Questions: 16 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L6";
+const LESSON_NUM = 6;
+const QUESTIONS = [{"q": "To give someone credit for a job is to", "o": ["choose that person to do a job.", "give that person a lot of money.", "wonder whether that person will do a good job.", "thank and praise that person."], "a": 3}, {"q": "Food that tastes foul is", "o": ["sweet.", "unpleasant.", "creamy.", "salty."], "a": 1}, {"q": "To enable someone to go on a", "o": ["trip is to order that person to go.", "hope that he or she will be able to go.", "make it possible for him or? her to go.", "warn that person not to go."], "a": 2}, {"q": "To rig the sails on a boat means to", "o": ["set them up.", "use them for sailing.", "repair them.", "buy them."], "a": 0}, {"q": "Foul weather is", "o": ["very hot.", "sunny and breezy.", "stormy.", "pleasant."], "a": 2}, {"q": "Which of these is a continent?", "o": ["California", "Paris", "Asia", "Mexico"], "a": 2}, {"q": "If someone is behind schedule, that person is probably", "o": ["acting in a careful way.", "not very kind.", "a hard worker.", "going to be late."], "a": 3}, {"q": "Gusts of wind are", "o": ["warm winds on summer nights.", "sudden strong winds.", "light, gentle winds.", "ice-cold winds."], "a": 1}, {"q": "A plateau is a broad area of", "o": ["lakes and streams.", "snowy mountain peaks.", "stores and restaurants.", "flat, high ground."], "a": 3}, {"q": "A ballplayer makes a foul when he or she", "o": ["makes a play that is against the rules.", "throws the ball to another player.", "makes a play that wins the game.", "accidentally falls down."], "a": 0}, {"q": "What might someone use to rig up a shelter? dishes, kitchen utensils, and food", "o": ["special computer programs", "whatever is nearby", "wood that he or she has bought", "for the job"], "a": 2}, {"q": "How might someone feel during", "o": ["an ordeal?", "upset", "bored joyful", "curious"], "a": 0}, {"q": "Which of these is someone most likely to buy on credit?", "o": ["a piece of fruit", "a notebook", "a box of crayons", "a piece of furniture"], "a": 3}, {"q": "A train schedule has", "o": ["pillows for passengers.", "snacks to eat on the train.", "times that trains arrive and leave.", "benches for passengers to sit on."], "a": 2}, {"q": "Why might a chasm be dangerous?", "o": ["It is likely to explode.", "Someone could fall into it.", "It has sharp thorns.", "It can be very fierce in protecting its babies."], "a": 1}, {"q": "An oil rig is a", "o": ["machine.", "field.", "map.", "worker."], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

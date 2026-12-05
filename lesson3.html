@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 3 - Lesson 3 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 3 &mdash; Lesson 3 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L3 &nbsp;·&nbsp; Questions: 14 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L3";
+const LESSON_NUM = 3;
+const QUESTIONS = [{"q": "Frail means the OPPOSITE of", "o": ["loud.", "hard.", "strong.", "mean."], "a": 2}, {"q": "A novel is a long", "o": ["made-up story.", "newspaper article.", "poem.", "song."], "a": 0}, {"q": "To volunteer for a job is to", "o": ["do it for pay.", "ask someone to do it.", "choose to do it.", "pay someone to do it."], "a": 2}, {"q": "Someone's currenthomeisthe place where that person", "o": ["used to live.", "lives now.", "plans to live in the future.", "was born."], "a": 1}, {"q": "A coast is the land", "o": ["where farmers grow crops.", "next to a mountain range.", "that someone owns.", "beside the sea."], "a": 3}, {"q": "At an auction, each item is sold", "o": ["for the same price.", "to the person who will pay the most.", "for a very low price.", "to the person who wants it most."], "a": 1}, {"q": "A town resident is a person who", "o": ["owns a store in the town.", "teaches school in the town.", "built the town long ago.", "lives in the town."], "a": 3}, {"q": "An animal might starve if it has no", "o": ["shelter.", "babies.", "food.", "enemies."], "a": 2}, {"q": "Which of these describes a volunteer?", "o": ["someone who earns money by teaching", "a helper in the schoolyard who works for no pay", "a student who comes to school every day", "a paid cafeteria worker"], "a": 1}, {"q": "Which of these is intelligent?", "o": ["a large boulder", "a plant that is too tiny for people to see", "a dog that can do tricks", "a school building"], "a": 2}, {"q": "A novel hairstyle is", "o": ["new and different.", "unattractive.", "very plain.", "very fancy."], "a": 0}, {"q": "Which of these is likely to coast?", "o": ["an elephant", "a child hiking up a hill", "a buffalo herd thundering across the plain", "a bike rider going downhill"], "a": 3}, {"q": "Which of these has a current?", "o": ["a table", "a banana", "a river", "a staircase"], "a": 2}, {"q": "Which of these is an ambition?", "o": ["a teacher", "a strong wish to learn to ski", "a swimming class", "a trip that costs a lot of money"], "a": 1}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

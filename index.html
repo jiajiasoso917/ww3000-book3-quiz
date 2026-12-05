@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 3 - Lesson 1 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 3 &mdash; Lesson 1 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L1 &nbsp;·&nbsp; Questions: 14 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L1";
+const LESSON_NUM = 1;
+const QUESTIONS = [{"q": "To examine a rock is to", "o": ["pick it up.", "throw it.", "set it on the ground.", "look at it closely."], "a": 3}, {"q": "A vessel is a large", "o": ["train.", "boat.", "airplane.", "car."], "a": 1}, {"q": "A jet is an airplane that", "o": ["is powered by a jet engine.", "flies like a helicopter.", "is powered by the wind.", "goes straight up like a rocket."], "a": 0}, {"q": "Which of these has tentacles?", "o": ["a tiger", "a building", "an octopus", "a sofa"], "a": 2}, {"q": "Sophie has interesting features. For example, she has", "o": ["large feet.", "a nice family.", "many good books.", "long eyelashes."], "a": 3}, {"q": "To grasp an idea is to", "o": ["think about it.", "understand it.", "be puzzled by it.", "think it isn't true."], "a": 1}, {"q": "What might give someone a scar?", "o": ["a talking animal story", "a funny movie", "the flu", "a cut that has healed"], "a": 3}, {"q": "There is a glass vessel on the table.l It is full of", "o": ["clothing.", "books.", "orange juice.", "bookcases."], "a": 2}, {"q": "Which of these can make a jet of water?", "o": ["a hose", "a pond", "a drinking glass", "a puddle"], "a": 0}, {"q": "Which of these is most likely to", "o": ["be fatal?", "an interesting book", "a good night's sleep a tornado", "a baseball game"], "a": 2}, {"q": "Which of these might be a cylinder?", "o": ["a fire", "a drinking glass", "the ocean", "a blast of wind"], "a": 1}, {"q": "Which of these is a marine creature?", "o": ["an elephant", "a grizzly bear", "a squirrel", "a dolphin"], "a": 3}, {"q": "To grasp someone's hand is to", "o": ["hold it tightly.", "pat it.", "touch it gently.", "scratch it."], "a": 0}, {"q": "Which of these might be one special feature of a school? Students go there to learn.", "o": ["The school has a computer", "center.", "There is a teacher for each classroom.", "Some students eat in the cafeteria."], "a": 1}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

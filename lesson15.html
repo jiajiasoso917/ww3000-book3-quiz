@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 3 - Lesson 15 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 3 &mdash; Lesson 15 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L15 &nbsp;·&nbsp; Questions: 15 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L15";
+const LESSON_NUM = 15;
+const QUESTIONS = [{"q": "Drawing talent is", "o": ["drawing paper.", "a drawing tool such as a pencil.", "drawing skill that comes naturally.", "a certain method of drawing."], "a": 2}, {"q": "When you do mental math, you", "o": ["use a calculator.", "use a pencil and paper.", "do math problems in your head.", "write your own math problems."], "a": 2}, {"q": "The third division in a sports", "o": ["league is one team divided into three parts.", "one part of the sports league.", "a group of three players.", "the third-best team in the league."], "a": 1}, {"q": "The outcome of a baseball game is", "o": ["the final score.", "the field where it is played.", "the number of people who come to watch it.", "the number of players playing in it."], "a": 0}, {"q": "To promote a worker is to hire that person to do a job.", "o": ["raise that person to a higher position.", "ask that person to do a better job.", "suggest places where that person", "DS might find a job."], "a": 1}, {"q": "Regret is a feeling of", "o": ["curiosity.", "anger.", "amazement.", "sadness."], "a": 3}, {"q": "Several theories explain why dinosaurs died out. A theory is", "o": ["a story that is made up to amuse listeners.", "an opinion that has not been proved.", "a way to do something.", "an opinion or idea that no one believes."], "a": 1}, {"q": "To rate shoes made by one company is to", "o": ["tell how good or bad they are compared to shoes made by other companies.", "complain about those shoes.", "make ads that will encourage people to buy those shoes.", "buy those shoes."], "a": 0}, {"q": "Which of these might be a pastime?", "o": ["washing dishes", "reading a good book", "cleaning your bedroom", "taking the bus to school"], "a": 1}, {"q": "To promote recycling is to", "o": ["encourage or support it.", "wonder if it is necessary.", "refuse to recycle items.", "ask someone else to do it for you."], "a": 0}, {"q": "Wh ch of these is an example of division?", "o": ["giving someone a gift", "baking a cake", "celebrating a birthday", "cutting a cake into slices"], "a": 3}, {"q": "Which of these Is a tournament?", "o": ["a series of chess games", "one chess game", "the winner of a chess game", "two chess players"], "a": 0}, {"q": "which of these is someone most likely to regret?", "o": ["winning·a prize", "eating lunch", "missing a party", "playing outdoors"], "a": 2}, {"q": "Center City has a slow growth rate. This means that", "o": ["there are fewer people living there than in most other places.", "the number of residents is growing more slowly than in other places.", "the amount of land there is shrinking.", "it has the least number of residents of any city in the state."], "a": 1}, {"q": "Which of these marks the division", "o": ["between California and Arizona?", "some of the same farm products the English language", "many of the same customs", "the border between these two states"], "a": 3}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

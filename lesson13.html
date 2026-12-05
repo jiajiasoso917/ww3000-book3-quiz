@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 3 - Lesson 13 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 3 &mdash; Lesson 13 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L13 &nbsp;·&nbsp; Questions: 18 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L13";
+const LESSON_NUM = 13;
+const QUESTIONS = [{"q": "A calendar shows", "o": ["seconds, minutes, and hours.", "planets, moons, and stars.", "days, weeks, and months.", "grass, trees, and flowers."], "a": 2}, {"q": "The Gulf of Mexico Is a large area of", "o": ["snowy mountaintops.", "ocean partly enclosed by land.", "high, flat land.", "grassland with very few trees."], "a": 1}, {"q": "Someone who leaves in haste leaves", "o": ["for vacation.", "without wanting to.", "after getting into trouble.", "very quickly."], "a": 3}, {"q": "Which of these is likely to surrender?", "o": ["a runner who wins a race", "soldiers who are losing a war", "students who earn high grades", "a cat that is sleeping in the sun"], "a": 1}, {"q": "When twenty people scatter, they", "o": ["jump up and down.", "shiver with cold.", "move quickly in different directions.", "quickly decide which game to play."], "a": 2}, {"q": "The president will speak to the nation atsixo' clock. This means that she will", "o": ["speak to everyone in the whole country.", "government leaders only.", "everyone in a certain city.", "everyone in a certain state."], "a": 0}, {"q": "Victoria has experience working with small children. This means that she", "o": ["does not like working with small children.", "has some funny stories to tell about working with small children.", "worked with small children for a short time only.", "gained knowledge and skill from working with small children."], "a": 3}, {"q": "A thrill is a feeling of", "o": ["misery.", "excitement.", "anger.", "sympathy."], "a": 1}, {"q": "Who celebrates a national holiday?", "o": ["everyone in a certain neighborhood", "everyone in a certain city", "everyone in a certain country", "everyone in a certain state"], "a": 2}, {"q": "Which of these might you find at a", "o": ["carnival?", "rides and food stalls", "desks and chalkboards nurses and hospital beds?", "taxis and office buildings"], "a": 0}, {"q": "when is someone most likely to experience pain?", "o": ["while asleep", "when that person has an injury", "while watching a movie C", "while reading a newspaper D"], "a": 1}, {"q": "When might there be a gulf between two friends?", "o": ["when they share a silly joke", "when one of the friends gives the other a gift", "when they disagree about an important topic", "when one friend is sad and the other offers comfort"], "a": 2}, {"q": "Which of these is a nation?", "o": ["Canada", "the state of California", "the city of Tokyo", "the continent of Europe"], "a": 0}, {"q": "To scatter breadcrumbs is to", "o": ["eat them.", "throw them here and there.", "use them in a recipe.", "discard them."], "a": 1}, {"q": "In the United States, mayors govern cities. In this sentence, govern means to become a leader.", "o": ["to count how many people live in", "the cities.", "to design new buildings for the cities.", "to be in charge of the cities."], "a": 3}, {"q": "Which means the OPPOSITE of hasty?", "o": ["foul-tasting", "slow and careful", "cool and unfriendly", "strong and brave"], "a": 1}, {"q": "Which of these describes an experience?", "o": ["a frightening event", "something that happens to a person", "a joyful event", "something that a person wants to find out"], "a": 1}, {"q": "Which of these is most likely to thrill", "o": ["someone?", "a roller-coaster ride", "walking to school mowing the lawn?", "eating an egg salad sandwich"], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

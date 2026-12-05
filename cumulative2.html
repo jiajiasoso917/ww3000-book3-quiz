@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 3 - Cumulative Test 2 (Lessons 1–5)</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 3 &mdash; Cumulative Test 2 (Lessons 1–5)</h1>
+<p>Read the passage. Choose the best answer for each sentence or question about a bold word.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Test: C2 &nbsp;·&nbsp; Questions: 12 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div class="passage">
+<h2>Help Wanted!</h2>
+    <p>On Tuesday night, a group of area residents will meet at Town Hall. These <b>volunteers</b> will discuss <b>novel</b> ideas for making the most of the town&rsquo;s beaches and docks. The mayor has asked that anyone interested in helping out attend the meeting.</p>
+    <p>&ldquo;Our area has many special <b>features</b>. One such feature is our beautiful <b>coast</b>,&rdquo; said Mayor Finley. &ldquo;These features should <b>attract</b> lots of visitors. We have some of the best spots for <b>recreation</b> in the entire state. People can swim, sail, and fish in our waters. But we need to make better use of all our <b>marine</b> services. Look at our docks. They can handle up to two hundred <b>vessels</b> a day. Right now, the docks are half-empty for most of the summer. The more boats we bring in, the better.&rdquo;</p>
+    <p>The mayor said he decided to <b>launch</b> this new effort because having more visitors could help many of the town&rsquo;s stores and restaurants.</p>
+    <p>&ldquo;This will take time and effort,&rdquo; the mayor said. &ldquo;And we need to <b>examine</b> all the possibilities. Let&rsquo;s <b>tackle</b> these problems now. That way we will get everything done before summer.&rdquo;</p>
+    <p>One group of residents suggested that special <b>events</b>, such as a sand-castle-building contest, would be a good idea. The mayor agreed. He asked all other interested residents to share their ideas on Tuesday night.</p>
+  </div>
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "C2";
+const LESSON_NUM = 202;
+const NO_SHUFFLE = true;
+const NO_SAVE = true;
+const RESULT_LABEL = "Cumulative Test 2";
+const QUESTIONS = [{"q": "<b>Volunteers</b> are people who", "o": ["offer to do a job, usually without pay.", "offer to do a job for pay.", "can not do a job.", "can do a job, but don't want to."], "a": 0}, {"q": "In this passage, <b>novel</b> means", "o": ["a long book.", "new.", "interesting.", "funny."], "a": 1}, {"q": "In this passage, <b>features</b> means", "o": ["movies.", "parts of the face.", "smiles.", "special things."], "a": 3}, {"q": "Which of these might you find along a <b>coast</b>?", "o": ["sand", "waves", "seashells", "all of the above"], "a": 3}, {"q": "In this passage, <b>attract</b> means to", "o": ["scare away.", "draw people to.", "give away.", "point at."], "a": 1}, {"q": "<b>Recreation</b> means", "o": ["your job.", "things you do for fun.", "things you do to help someone.", "homework."], "a": 1}, {"q": "In this passage, <b>marine</b> means", "o": ["new.", "having to do with a town.", "having to do with boats.", "free."], "a": 2}, {"q": "In this passage, <b>vessels</b> means", "o": ["glasses.", "pitchers.", "bowls.", "boats and ships."], "a": 3}, {"q": "In this passage, <b>launch</b> means", "o": ["to get started.", "to finish.", "a small meal.", "a small boat."], "a": 0}, {"q": "When you <b>examine</b> something, you", "o": ["change it.", "swap it for another thing.", "look at it closely.", "find it."], "a": 2}, {"q": "To <b>tackle</b> a problem means to", "o": ["ignore it.", "be scared of it.", "try to do something about it.", "create it."], "a": 2}, {"q": "<b>Events</b> are things that", "o": ["are new.", "are useful.", "fail.", "happen."], "a": 3}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

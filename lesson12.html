@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 3 - Lesson 12 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 3 &mdash; Lesson 12 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L12 &nbsp;·&nbsp; Questions: 20 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L12";
+const LESSON_NUM = 12;
+const QUESTIONS = [{"q": "We arranged rows of chairs for the meeting. In th s sentence, arranged means", "o": ["rented.", "bought.", "borrowed.", "put in a certain order."], "a": 3}, {"q": "The teacher's influence Is clear'n her students improved writing skills This means that the teacher", "o": ["is afraid that the students' writing skills will not improve.", "hopes that the students' writing skills will improve.", "helped the students to improve their writing skills.", "is unable to help the students improve their writing skills."], "a": 2}, {"q": "People somet mes need patterns to", "o": ["help them cook fancy meals.", "draw fancy shapes.", "drive fancy cars.", "buy fancy clothes."], "a": 1}, {"q": "Guards released the prisoners from their cells. In this sentence, cells means", "o": ["uniforms.", "small rooms.", "handcuffs.", "units of living matter."], "a": 1}, {"q": "A vision of the future is", "o": ["an event that will certainly happen", "a book about the future.", "a dream or hope for the future.", "a movie about the future."], "a": 2}, {"q": "To arouse someone's interest in a topic is to", "o": ["make that person feel excited about the topic.", "tell that person made-up stories about the topic.", "tell that person secrets about the topic.", "teach that person facts about the topic."], "a": 0}, {"q": "The Eltons plan to adopt a baby.", "o": ["This means that Mrs. Elton will give birth to the baby.", "Mr. and Mrs. Elton will be the baby's uncle and aunt.", "they will raise someone else's baby as their own.", "they will baby-sit until the baby's parents come home."], "a": 2}, {"q": "The king's actions influenced the battle. This means that he", "o": ["is famous.", "caused a change in the fighting.", "was a great leader.", "wrote history books."], "a": 1}, {"q": "A television series is a", "o": ["television channel.", "television actor.", "show to make you laugh.", "number of programs shown in a certain order."], "a": 3}, {"q": "We arranged to meet at noon. In this", "o": ["sentence, arranged means planned.", "hoped.", "failed.", "tried."], "a": 0}, {"q": "People can improve their vision by", "o": ["wearing warm clothing.", "hearing aids.", "eyeglasses.", "rubber gloves."], "a": 2}, {"q": "An ear infection is", "o": ["a hearing aid.", "a hearing problem.", "an ear injury.", "a disease of the ear."], "a": 3}, {"q": "People have red and white blood cells. In this sentence, cells means", "o": ["small rooms.", "units of living matter.", "veins.", "small enclosed spaces."], "a": 1}, {"q": "Marty was aroused by a loud crash.", "o": ["This means that the sound did not bother him.", "made him angry.", "woke him up.", "scared him."], "a": 2}, {"q": "Which of these is most likely to injure", "o": ["a person's health?", "lack of sleep", "reading good books healthy meals", "regular exercise"], "a": 0}, {"q": "These books had a strong influence on Linda's ideas about history. This means that reading these books", "o": ["was very difficult for Linda.", "made Linda feel excited.", "made Linda want to read more books about history.", "changed Linda's ideas about history."], "a": 3}, {"q": "To adopt a plan is to", "o": ["throw it out.", "change it.", "decide to use it.", "think about creating a new plan."], "a": 2}, {"q": "Which of these is an injury?", "o": ["a frightening book", "a bad dream", "the flu", "a broken arm"], "a": 3}, {"q": "To form honeycombs, bees make six-sided wax cells. In this sentence,", "o": ["cells means small enclosed spaces.", "units of living matter.", "small homes.", "small amounts of honey."], "a": 0}, {"q": "Which of these has a pattern?", "o": ["a sheet of pink paper", "a striped T-shirt", "a solid black T-shirt?", "a sheet of white paper"], "a": 1}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

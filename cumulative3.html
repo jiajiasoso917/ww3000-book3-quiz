@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 3 - Cumulative Test 3 (Lessons 1–10)</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 3 &mdash; Cumulative Test 3 (Lessons 1–10)</h1>
+<p>Read the passage. Choose the best answer for each sentence or question about a bold word.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Test: C3 &nbsp;·&nbsp; Questions: 12 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div class="passage">
+<h2>Streets of Water</h2>
+    <p>Imagine a city where everyone gets around without cars or buses. In fact, there are no streets at all! Does this sound like a city of the future? Well, it isn&rsquo;t. It&rsquo;s a city that was founded in the fifth century. It&rsquo;s Venice, Italy.</p>
+    <p>Look at a map of Italy. Venice seems to <b>dangle</b> off its northeast coast like a charm on a bracelet. Venice was built on a group of <b>marshy</b> islands. The people who built it were fleeing attacks on the mainland. Since it was about three miles away, it was much easier to <b>defend</b>. Today, people <b>rely</b> on trains and boats to get there from the mainland.</p>
+    <p>Venice may be the most unusual city on the <b>continent</b> of Europe. Instead of streets, there are hundreds of canals. These canals are like rivers. They connect the one hundred or so small islands that make up the city. The largest of these is called the Grand Canal. Three bridges <b>span</b> the Grand Canal. The most famous of these is the Rialto Bridge. It is a well-known <b>landmark</b>. Beautiful palaces and other <b>structures</b> line the canal&rsquo;s banks.</p>
+    <p>The Grand Canal is the most important of Venice&rsquo;s waterways. All kinds of boats travel up and down the canal. There are its famous gondolas (gon&acute; d&schwa; l&schwa;z), of course. There are also many boats carrying <b>freight</b>. Large boats called <i>vaporettos</i> (vap &schwa; ret&acute; &omacr;z) travel the canals, too. These boats <b>enable</b> people to get around the city. They do the job buses do in a city with streets. Imagine jumping on a boat instead of a school bus every day to go to school!</p>
+    <p>All the supplies people need&mdash;from food to building materials&mdash;must be brought in by boat. When there is a fire, special fireboats pump water from the canals to put it out. The only <b>additional</b> <b>method</b> of transportation is walking or riding a bike. There are many narrow alleys and squares to explore beyond the canals.</p>
+    <p>If you visit Venice, you will really feel as if you&rsquo;ve stepped into another world and another time.</p>
+  </div>
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "C3";
+const LESSON_NUM = 203;
+const NO_SHUFFLE = true;
+const NO_SAVE = true;
+const RESULT_LABEL = "Cumulative Test 3";
+const QUESTIONS = [{"q": "Read this sentence from the passage. Venice seems to <b>dangle</b> off its northeast coast like a charm on a bracelet. Which word could you use to replace the word <b>dangle</b> in this sentence?", "o": ["hang", "move", "collapse", "zigzag"], "a": 0}, {"q": "<b>Marshy</b> islands are those that are", "o": ["dry.", "icy and cold.", "like a desert.", "soft and wet."], "a": 3}, {"q": "In this passage, <b>defend</b> means to", "o": ["attack.", "protect.", "settle.", "find."], "a": 1}, {"q": "Read this sentence from the passage. Today, people <b>rely</b> on trains and boats to get there from the mainland. Which word could you use to replace the word <b>rely</b> in this sentence?", "o": ["need", "count", "descend", "thrive"], "a": 1}, {"q": "A <b>continent</b> is a", "o": ["state.", "country.", "large land area.", "big nation."], "a": 2}, {"q": "In this passage, <b>span</b> means to", "o": ["flow.", "stretch from one side to the other.", "move from one place to another.", "get wider."], "a": 1}, {"q": "A <b>landmark</b> is a", "o": ["building or feature that's easy to see.", "beautiful building.", "mark on the ground.", "picture on the land."], "a": 0}, {"q": "<b>Structures</b> are", "o": ["natural features.", "large mountains.", "things that are built.", "ponds or lakes."], "a": 2}, {"q": "Read this sentence from the passage. There are also many boats carrying <b>freight</b>. Which word could you use to replace the word <b>freight</b> in this sentence?", "o": ["goods", "people", "passengers", "tourists"], "a": 0}, {"q": "To <b>enable</b> means to", "o": ["forbid.", "prevent.", "make possible.", "make impossible."], "a": 2}, {"q": "<b>Additional</b> means", "o": ["less than.", "added.", "odd.", "even."], "a": 1}, {"q": "A <b>method</b> is a", "o": ["way of doing something.", "use.", "machine.", "instrument."], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

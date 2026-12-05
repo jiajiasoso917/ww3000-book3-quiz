@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 3 - Lesson 4 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 3 &mdash; Lesson 4 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L4 &nbsp;·&nbsp; Questions: 18 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L4";
+const LESSON_NUM = 4;
+const QUESTIONS = [{"q": "Nectar is", "o": ["tiny drops of water.", "a sweet liquid from flowers.", "a sweet liquid that bees make.", "hard candy."], "a": 1}, {"q": "When curtains flutter, they", "o": ["flap.", "close.", "open.", "fall down."], "a": 0}, {"q": "Which of these might have one or more spans?", "o": ["a tablecloth", "a boulder", "a monkey", "a bridge"], "a": 3}, {"q": "A border between two countries is a", "o": ["river valley.", "dividing line.", "battle.", "meeting."], "a": 1}, {"q": "The house was an average house.", "o": ["This means it was two stories tall.", "between two other houses.", "not special or unusual in any way.", "painted white."], "a": 2}, {"q": "Timber comes from", "o": ["flowers.", "cereal.", "leaves.", "tree trunks."], "a": 3}, {"q": "A picture's border is its", "o": ["edge.", "colors.", "style.", "artist."], "a": 0}, {"q": "To span a river is to", "o": ["paddle a canoe in it.", "swim in it.", "stretch from one side to the other.", "travel many miles down the river."], "a": 2}, {"q": "About two hundred customers per night is the average for Marie's Restaurant. This means that", "o": ["two hundred customers came to the restaurant on its very best night.", "usually there are fewer customers at Marie's Restaurant.", "usually there are more customers at Marie's Restaurant.", "about two hundred customers come to the restaurant each night."], "a": 3}, {"q": "Which of these could be called", "o": ["moisture?", "dust", "tears rocks", "cloth"], "a": 1}, {"q": "How do you find the average of 1, 2, and 3?", "o": ["You add the three numbers and then divide the sum by 3.", "You add the three numbers. The average is 6, the sum of 1, 2, and 3.", "You add the three numbers and then subtract 3.", "You multiply 1 by 2. Then you multiply 2 by 3. The average is 6."], "a": 0}, {"q": "Which of these builds a cocoon?", "o": ["a butterfly", "a honeybee", "a moth?", "a caterpillar"], "a": 3}, {"q": "Which of these could be timber?", "o": ["a forest", "a city", "an ocean", "a lake"], "a": 0}, {"q": "Which of these might be a pet cat's", "o": ["life span?", "ten pounds", "black and white eighteen years", "Missy"], "a": 2}, {"q": "Moist has the same meaning as", "o": ["cozy.", "sad.", "warm.", "damp."], "a": 3}, {"q": "Which of these is not suitable for", "o": ["school?", "bare feet", "a clean shirt", "a plain dress new shoes"], "a": 0}, {"q": "Which of these is a process? a cookbook filled with delicious", "o": ["recipes", "a restaurant cook", "a pizza", "following a recipe step-by-step"], "a": 3}, {"q": "Canada borders the United States.", "o": ["This means that Canada is smaller than the United States.", "in the United States.", "next to the United States.", "like the United States."], "a": 2}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 3 - Final Test 1 (Lessons 1–15)</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 3 &mdash; Final Test 1 (Lessons 1–15)</h1>
+<p>Read the passage. Choose the best answer for each sentence or question about a bold word.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Test: F1 &nbsp;·&nbsp; Questions: 12 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div class="passage">
+<p>Dear Neighbor:</p>
+    <p>As you know, I am an easygoing person. No one could describe me as <b>finicky</b>. I am not in the <b>habit</b> of complaining to my neighbors whenever I do not like something. If there are problems between my neighbors and me, I <b>arrange</b> a meeting to talk things over. At all times, I try to <b>promote</b> a friendly neighborhood</p>
+    <p>However, last night I had a dreadful <b>experience</b> because of your dog, Popsie. My work <b>schedule</b> makes it necessary for me to wake up at 6 o&rsquo;clock each morning, so I am usually in bed by 9 o&rsquo;clock. Around 10 o&rsquo;clock last night, Popsie&rsquo;s loud barking <b>aroused</b> me from a deep sleep. I had just fallen asleep again when I knew that something was terribly wrong. I smelled a really <b>foul</b> odor. It was <b>drifting</b> into my bedroom window. For a few minutes, the smell <b>mystified</b> me. Then I understood. Popsie must have met an unfriendly skunk.</p>
+    <p>This horrible odor <b>frustrated</b> all my efforts to get some rest. Due to lack of sleep, I was unable to go to work today. I feel that you and your dog are <b>responsible</b>. Please make sure that this does not happen again!</p>
+    <p>Sincerely,<br>Ms. Gardenia Grump</p>
+  </div>
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "F1";
+const LESSON_NUM = 301;
+const NO_SHUFFLE = true;
+const NO_SAVE = true;
+const RESULT_LABEL = "Final Test 1";
+const QUESTIONS = [{"q": "Read these sentences from the letter. As you know, I am an easygoing person. No one could describe me as <b>finicky</b>. <b>Finicky</b> means the OPPOSITE of", "o": ["bold.", "easygoing.", "kind.", "generous."], "a": 1}, {"q": "Read these words from the letter. I am not in the <b>habit</b> of complaining to my neighbors ... This sentence means that Ms. Grump", "o": ["does not complain very often.", "does a lot of complaining.", "never listens to complaints from her neighbors.", "listens to many complaints from her neighbors."], "a": 0}, {"q": "Read this sentence from the letter. If there are problems between my neighbors and me, I <b>arrange</b> a meeting to talk things over. In this sentence, <b>arrange</b> means", "o": ["to put in a certain order.", "to cause a change.", "to act quickly.", "to plan."], "a": 3}, {"q": "Read these words from the letter. ... I try to <b>promote</b> a friendly neighborhood. In this sentence, <b>promote</b> means", "o": ["keep in touch with friends.", "command or order.", "encourage or support.", "meet new people."], "a": 2}, {"q": "Read this sentence from the letter. However, last night I had a dreadful <b>experience</b> because of your dog, Popsie. An <b>experience</b> is something that", "o": ["happens at night.", "happens to someone.", "has to do with dogs.", "is always very upsetting."], "a": 1}, {"q": "Read these words from the letter. My work <b>schedule</b> makes it necessary for me to wake up at 6 o'clock each morning ... In this sentence, <b>schedule</b> means", "o": ["a list of times when buses arrive and leave.", "a boss.", "an alarm clock.", "a plan that gives times for different things to happen."], "a": 3}, {"q": "Read these words from the letter. ... Popsie's loud barking <b>aroused</b> me from a deep sleep. To arouse someone is to", "o": ["make that person feel sick.", "anger that person.", "confuse that person.", "wake that person up."], "a": 3}, {"q": "Read this sentence from the letter. I smelled a really <b>foul</b> odor. In this sentence, <b>foul</b> means", "o": ["unpleasant.", "illegal.", "mysterious.", "unusual."], "a": 0}, {"q": "Read this sentence from the letter. It was <b>drifting</b> into my bedroom window. In this sentence, <b>drifting</b> means", "o": ["being carried on the air.", "floating on the water.", "coming from the other room.", "being thrown."], "a": 0}, {"q": "Read this sentence from the letter. For a few minutes, the smell <b>mystified</b> me. This sentence means that the smell", "o": ["scared Ms. Grump because she knew it came from a fierce skunk.", "puzzled Ms. Grump because she did not know what it came from.", "exhausted Ms. Grump because it would not let her sleep.", "pleased Ms. Grump because it smelled so lovely."], "a": 1}, {"q": "Read this sentence from the letter. This horrible odor <b>frustrated</b> all my efforts to get some rest. What does this sentence mean?", "o": ["The smell prevented Ms. Grump from sleeping.", "The smell got worse and worse.", "Ms. Grump could not sleep because the skunk scared her.", "Ms. Grump could not sleep because Popsie kept barking."], "a": 0}, {"q": "Read this sentence from the letter. I feel that you and your dog are <b>responsible</b>. In this sentence, what does Ms. Grump mean?", "o": ["You and your dog are very reliable.", "You and your dog cannot be trusted.", "You and your dog caused my problem.", "You and your dog are probably sorry for what you did."], "a": 2}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

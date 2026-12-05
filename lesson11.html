@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 3 - Lesson 11 Test</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 3 &mdash; Lesson 11 Test</h1>
+<p>Choose the best way to complete each sentence or answer each question.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Lesson: L11 &nbsp;·&nbsp; Questions: 18 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "L11";
+const LESSON_NUM = 11;
+const QUESTIONS = [{"q": "A vacant apartment is one that is", "o": ["on the top floor.", "dirty.", "fancy.", "empty."], "a": 3}, {"q": "After preschool, primary school is", "o": ["the first school most children attend.", "the second school most children attend.", "the third school most children attend.", "the last school most children attend."], "a": 0}, {"q": "Where do you place the stress in the", "o": ["word contain?", "on the second syllable", "on the first syllable on both syllables equally", "on neither syllable"], "a": 0}, {"q": "Which of these might be frustrating?", "o": ["a delicious breakfast", "a good night's sleep", "a jar lid that is on too tight", "a bike ride on a sunny day"], "a": 2}, {"q": "To take a risk is to take", "o": ["a hike.", "the chance of getting hurt.", "a quick swim.", "a short break."], "a": 1}, {"q": "A person graduates when he or she", "o": ["finishes a course of study.", "starts high school.", "starts middle school.", "receives high grades."], "a": 0}, {"q": "Which of these activities is most", "o": ["vigorous?", "taking a walk", "watching TV reading in a chair", "running"], "a": 3}, {"q": "To urge someone to read a certain book's to command that person to read it.", "o": ["find out whether that person", "has read it.", "try to get that person to read it.", "allow that person to read it."], "a": 2}, {"q": "To stress a topic is to", "o": ["pay special attention to it.", "discuss it.", "become nervous about it.", "feel bored by it."], "a": 0}, {"q": "To risk an accident is to", "o": ["prevent one.", "take chances that may cause one.", "try to cause an accident.", "barely escape from an accident."], "a": 1}, {"q": "A primary rule is one that is", "o": ["difficult to follow.", "easy to understand.", "usually broken.", "most important."], "a": 3}, {"q": "A high school graduate is someone who has", "o": ["taken some high school classes.", "read many books.", "finished high school.", "played on high school sports teams."], "a": 2}, {"q": "Which of these is most likely to come", "o": ["w th a diagram?", "a book of fairy tales", "a new pair of blue jeans a box of crayons", "a toy that has to be put together"], "a": 3}, {"q": "A prank is meant to be", "o": ["educational.", "funny.", "helpful.", "harmful."], "a": 1}, {"q": "Which of these is most likely to frustrate someone's travel plans?", "o": ["sunny weather", "a long vacation", "an invitation to stay with grandparents", "a lost train ticket"], "a": 3}, {"q": "Which of these is risky behavior?", "o": ["riding a bike without a helmet", "turning off your bedroom light at night", "crossing the street when the \"WALK\" signal is on", "borrowing a book from your local library"], "a": 0}, {"q": "Which of these is most likely to cause", "o": ["stress?", "getting a good night's sleep", "being the lead actor in a play taking a walk", "eating breakfast"], "a": 1}, {"q": "Alex has an urge to go swimming. This means that he", "o": ["has a strong wish to go.", "has agreed to go.", "does not know how to swim.", "swims almost every day."], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>

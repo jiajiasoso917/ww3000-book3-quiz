@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WW3000 Book 3 - Cumulative Test 4 (Lessons 1–10)</title>
+<link rel="stylesheet" href="common.css">
+</head>
+<body>
+<h1>WW3000 Book 3 &mdash; Cumulative Test 4 (Lessons 1–10)</h1>
+<p>Read the passage. Choose the best answer for each sentence or question about a bold word.</p>
+
+<div id="start">
+  <label>Name 姓名 <input id="studentName" placeholder="Your name"></label>
+  <label>Class 班级 <input id="studentClass" placeholder="Your class"></label>
+  <p>Test: C4 &nbsp;·&nbsp; Questions: 12 &nbsp;·&nbsp; You get exactly one retry.</p>
+  <button onclick="startQuiz()">Start 开始做题</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <div class="passage">
+<h2>The Show Must Go On</h2>
+    <p>Putting on a show with your friends can be lots of fun. Of course, there&rsquo;s a good chance things won&rsquo;t go quite as planned.</p>
+    <p>Last summer the kids in my neighborhood decided to put on a show for our families. My grandmother used to <b>act</b> in plays when she was a young woman, so we knew she&rsquo;d enjoy our show.</p>
+    <p>One day we all got together at Samantha&rsquo;s house to make plans. Nobody could agree on what to do, so Derek came up with a good <b>solution</b>. Everyone would get five minutes. They could choose what to do&mdash;sing, dance, tell a story, or whatever.</p>
+    <p>Let me <b>confess</b> something. The last time I was in a play at school, I forgot all my lines! I had worked for weeks to <b>memorize</b> them. But when I got on stage, I couldn&rsquo;t remember a thing. So Molly and I decided to be in charge of building the stage.</p>
+    <p>The next day, the other kids practiced their songs and skits. Molly and I got to work on our job. First we found a good spot and began to <b>rig</b> up a stage. We found a long metal <b>rod</b> and placed it between two trees. Then we found an old curtain and hung it on the rod. It looked really nice.</p>
+    <p>On Sunday, we invited all our families and friends to Samantha&rsquo;s backyard. We set up chairs and made everything look really nice. As soon as the sun went down, we got ready for the play to start. As performers gathered behind the curtain, someone turned on a light. Immediately, we heard a big laugh from our audience. Oh, no! We hadn&rsquo;t realized the curtain was nearly <b>transparent</b>. The audience could see everything that was going on backstage!</p>
+    <p>We turned off the lights and waited for everyone to stop giggling. After a short <b>interval</b>, the show began. First, Malik and his sister Tanya sang &ldquo;My Country &rsquo;Tis of Thee,&rdquo; and everyone clapped. Next, Anita did a super tap dance.</p>
+    <p>Then the trouble began. A huge <b>gust</b> of wind blew through the yard. It&rsquo;s a good thing there was a <b>pause</b> in the show at that moment, because the curtain came crashing down, rod and all. Boom! It lay in a <b>crumpled</b> heap on the ground. So much for our great stage!</p>
+    <p>Nobody got hurt, and it was just an old curtain after all. So Samantha gave a <b>signal</b>, and the next performers began to sing&mdash;on what was left of the stage. The rest of the performances went smoothly and were enjoyed by all.</p>
+    <p>As the old saying goes, &ldquo;The show must go on!&rdquo;</p>
+  </div>
+  <div id="questions"></div>
+  <button onclick="submitQuiz()">Submit 交卷</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2 id="scoreLine"></h2>
+  <p id="copyLine"></p>
+  <button onclick="copyScore()">Copy score 复制成绩</button>
+  <span id="retryArea"></span>
+  <h2>Answer review 答案回顾</h2>
+  <div id="review"></div>
+</div>
+
+<script>
+const LESSON_ID = "C4";
+const LESSON_NUM = 204;
+const NO_SHUFFLE = true;
+const NO_SAVE = true;
+const RESULT_LABEL = "Cumulative Test 4";
+const QUESTIONS = [{"q": "In this passage, <b>act</b> means to", "o": ["play a part in a play.", "write a play.", "sing a song.", "do something."], "a": 0}, {"q": "In this passage, a <b>solution</b> is", "o": ["a mixture of things.", "liquid and other stuff combined.", "brine.", "an answer to a problem."], "a": 3}, {"q": "Read this sentence from the passage. Let me <b>confess</b> something. Which word could you use to replace the word <b>confess</b> in this sentence?", "o": ["confuse", "admit", "show", "imagine"], "a": 1}, {"q": "To <b>memorize</b> something is to", "o": ["read it.", "paint it.", "learn it by heart.", "think about it."], "a": 2}, {"q": "Read this sentence from the passage. First we found a good spot and began to <b>rig</b> up a stage. In this sentence, <b>rig</b> means", "o": ["to set up sails on a boat.", "to make something using what is on hand.", "to use a special kind of machine.", "to pick up."], "a": 1}, {"q": "A <b>rod</b> is a", "o": ["hook.", "curtain.", "thin, straight piece of wood or metal.", "small, round piece of wood or metal."], "a": 2}, {"q": "Read this sentence from the passage. We hadn't realized the curtain was nearly <b>transparent</b>. Which word could you use to replace the word <b>transparent</b> in this sentence?", "o": ["torn", "see-through", "heavy", "thick"], "a": 1}, {"q": "In this passage, <b>interval</b> means", "o": ["the time between events.", "the space between the stage and the audience.", "the length of the curtain.", "the length of the show."], "a": 0}, {"q": "A <b>gust</b> of wind is a", "o": ["gentle breeze.", "hurricane.", "sudden, strong wind.", "gradual increase in wind strength."], "a": 2}, {"q": "A <b>pause</b> is a", "o": ["short act.", "short break.", "long interval.", "long speech."], "a": 1}, {"q": "<b>Crumpled</b> means", "o": ["neat and smooth.", "flat and ironed.", "tidy and even.", "crushed and wrinkled."], "a": 3}, {"q": "Read this sentence from the passage. So Samantha gave a <b>signal</b>, and the next performers began to sing-on what was left of the stage. In this sentence, <b>signal</b> means", "o": ["a sign.", "a warning.", "an object.", "a loud horn blast."], "a": 0}]
+</script>
+<script src="common.js"></script>
+</body>
+</html>
